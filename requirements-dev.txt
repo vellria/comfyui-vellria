@@ -1,0 +1,6 @@
+-r requirements.txt
+numpy
+pillow
+pytest
+responses
+# optional: torch (the IMAGE tensor tests are skipped without it)

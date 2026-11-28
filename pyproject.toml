@@ -1,0 +1,23 @@
+[project]
+# Comfy Registry naming rule: "Don't include 'ComfyUI' in the name"
+# (https://docs.comfy.org/registry/specifications), so the node id is "vellria"
+# while the git repository is called comfyui-vellria.
+name = "vellria"
+version = "0.1.0"
+description = "ComfyUI nodes for the Vellria API: text-to-image, image editing with reference images, text-to-video and image-to-video. Uses your Vellria credits."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+dependencies = ["requests>=2.28"]
+classifiers = ["Operating System :: OS Independent"]
+
+[project.urls]
+Repository = "https://github.com/vellria/comfyui-vellria"
+Documentation = "https://vellria.com/en/docs"
+"Bug Tracker" = "https://github.com/vellria/comfyui-vellria/issues"
+
+[tool.comfy]
+PublisherId = "vellria"
+DisplayName = "Vellria"
+# TODO: set Icon to a public square image URL (SVG/PNG/JPG/GIF, max 400x400) before publishing.
+Icon = ""

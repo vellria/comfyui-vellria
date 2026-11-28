@@ -1,0 +1,5819 @@
+{
+ "image": [
+  {
+   "id": "vellria-seedream-5-pro",
+   "slug": "vellria-seedream-5-pro",
+   "label": "Seedream 5 Pro",
+   "kind": "image",
+   "family": "seedream-5-pro",
+   "developer": "ByteDance",
+   "text": {
+    "sizes": [
+     {
+      "id": "1536*1536",
+      "label": "1536×1536 (1:1, 2K)",
+      "credits": 10,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*1328",
+      "label": "1776×1328 (4:3, 2K)",
+      "credits": 10,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1328*1776",
+      "label": "1328×1776 (3:4, 2K)",
+      "credits": 10,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*1152",
+      "label": "2048×1152 (16:9, 2K)",
+      "credits": 10,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1152*2048",
+      "label": "1152×2048 (9:16, 2K)",
+      "credits": 10,
+      "ratio": "9:16",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "1536*1536",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "reasoning",
+      "type": "enum",
+      "values": [
+       {
+        "id": "enabled",
+        "label": "Enabled"
+       },
+       {
+        "id": "disabled",
+        "label": "Disabled"
+       }
+      ],
+      "default": "enabled"
+     }
+    ],
+    "reference_images": {
+     "min": 0,
+     "max": 10,
+     "extra_credits": 1,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": 36000000
+     }
+    }
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1536*1536",
+      "label": "1536×1536 (1:1, 2K)",
+      "credits": 10,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*1328",
+      "label": "1776×1328 (4:3, 2K)",
+      "credits": 10,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1328*1776",
+      "label": "1328×1776 (3:4, 2K)",
+      "credits": 10,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*1152",
+      "label": "2048×1152 (16:9, 2K)",
+      "credits": 10,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1152*2048",
+      "label": "1152×2048 (9:16, 2K)",
+      "credits": 10,
+      "ratio": "9:16",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "1536*1536",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "reasoning",
+      "type": "enum",
+      "values": [
+       {
+        "id": "enabled",
+        "label": "Enabled"
+       },
+       {
+        "id": "disabled",
+        "label": "Disabled"
+       }
+      ],
+      "default": "enabled"
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 1,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": 36000000
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-qwen-3",
+   "slug": "vellria-qwen-3",
+   "label": "Qwen 3",
+   "kind": "image",
+   "family": "qwen-3",
+   "developer": "Alibaba",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1536*1024",
+      "label": "1536×1024 (3:2)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1024*1536",
+      "label": "1024×1536 (2:3)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "1.5K"
+     },
+     {
+      "id": "2048*1536",
+      "label": "2048×1536 (4:3, 2K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1536*2048",
+      "label": "1536×2048 (3:4, 2K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*1152",
+      "label": "2048×1152 (16:9)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1152*2048",
+      "label": "1152×2048 (9:16)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 8000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     },
+     {
+      "name": "negative_prompt",
+      "type": "text",
+      "max_length": 8000
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1280*960",
+      "label": "1280×960 (4:3)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "1.3K"
+     },
+     {
+      "id": "960*1280",
+      "label": "960×1280 (3:4)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "1.3K"
+     },
+     {
+      "id": "1280*720",
+      "label": "1280×720 (16:9)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "720*1280",
+      "label": "720×1280 (9:16)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     },
+     {
+      "id": "1440*1440",
+      "label": "1440×1440 (1:1, max.)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "1.4K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 8000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     },
+     {
+      "name": "negative_prompt",
+      "type": "text",
+      "max_length": 8000
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 3,
+     "extra_credits": 1,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-qwen-3-pro",
+   "slug": "vellria-qwen-3-pro",
+   "label": "Qwen 3 Pro",
+   "kind": "image",
+   "family": "qwen-3-pro",
+   "developer": "Alibaba",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 10,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1536*1024",
+      "label": "1536×1024 (3:2)",
+      "credits": 10,
+      "ratio": "3:2",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1024*1536",
+      "label": "1024×1536 (2:3)",
+      "credits": 10,
+      "ratio": "2:3",
+      "tier": "1.5K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 8000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     },
+     {
+      "name": "negative_prompt",
+      "type": "text",
+      "max_length": 8000
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 10,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1280*960",
+      "label": "1280×960 (4:3)",
+      "credits": 10,
+      "ratio": "4:3",
+      "tier": "1.3K"
+     },
+     {
+      "id": "960*1280",
+      "label": "960×1280 (3:4)",
+      "credits": 10,
+      "ratio": "3:4",
+      "tier": "1.3K"
+     },
+     {
+      "id": "1280*720",
+      "label": "1280×720 (16:9)",
+      "credits": 10,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "720*1280",
+      "label": "720×1280 (9:16)",
+      "credits": 10,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     },
+     {
+      "id": "1440*1440",
+      "label": "1440×1440 (1:1, max.)",
+      "credits": 10,
+      "ratio": "1:1",
+      "tier": "1.4K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 8000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     },
+     {
+      "name": "negative_prompt",
+      "type": "text",
+      "max_length": 8000
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 3,
+     "extra_credits": 1,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-qwen-image-edit-2511",
+   "slug": "vellria-qwen-image-edit-2511",
+   "label": "Qwen Image Edit 2511",
+   "kind": "image",
+   "family": "qwen",
+   "developer": "Alibaba",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 6,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1280*960",
+      "label": "1280×960 (4:3)",
+      "credits": 6,
+      "ratio": "4:3",
+      "tier": "1.3K"
+     },
+     {
+      "id": "960*1280",
+      "label": "960×1280 (3:4)",
+      "credits": 6,
+      "ratio": "3:4",
+      "tier": "1.3K"
+     },
+     {
+      "id": "1280*720",
+      "label": "1280×720 (16:9)",
+      "credits": 6,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "720*1280",
+      "label": "720×1280 (9:16)",
+      "credits": 6,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 6,
+      "ratio": "adaptive",
+      "tier": "1K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 3,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-qwen-image-2-1",
+   "slug": "vellria-qwen-image-2-1",
+   "label": "Qwen Image 2.1",
+   "kind": "image",
+   "family": "qwen-image-2-1",
+   "developer": "Alibaba",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 7,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 7,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 7,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1184*896",
+      "label": "1184×896 (4:3)",
+      "credits": 7,
+      "ratio": "4:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "896*1184",
+      "label": "896×1184 (3:4)",
+      "credits": 7,
+      "ratio": "3:4",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1376*768",
+      "label": "1376×768 (16:9)",
+      "credits": 7,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1376",
+      "label": "768×1376 (9:16)",
+      "credits": 7,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 8,
+      "ratio": "adaptive",
+      "tier": "1K"
+     },
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1184*896",
+      "label": "1184×896 (4:3)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "896*1184",
+      "label": "896×1184 (3:4)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1376*768",
+      "label": "1376×768 (16:9)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1376",
+      "label": "768×1376 (9:16)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 1,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-seedream-5-lite",
+   "slug": "vellria-seedream-5-lite",
+   "label": "Seedream 5 Lite",
+   "kind": "image",
+   "family": "seedream-5-lite",
+   "developer": "ByteDance",
+   "text": {
+    "sizes": [
+     {
+      "id": "3072*3072",
+      "label": "3072×3072 (1:1, 3K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "3K"
+     },
+     {
+      "id": "3456*2592",
+      "label": "3456×2592 (4:3, 3K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "3K"
+     },
+     {
+      "id": "2592*3456",
+      "label": "2592×3456 (3:4, 3K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "3K"
+     },
+     {
+      "id": "3744*2496",
+      "label": "3744×2496 (3:2, 4K)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "4K"
+     },
+     {
+      "id": "2496*3744",
+      "label": "2496×3744 (2:3, 4K)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "4K"
+     },
+     {
+      "id": "4096*2304",
+      "label": "4096×2304 (16:9, 4K)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "4K"
+     },
+     {
+      "id": "2304*4096",
+      "label": "2304×4096 (9:16, 4K)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "4K"
+     },
+     {
+      "id": "4704*2016",
+      "label": "4704×2016 (21:9, 4K)",
+      "credits": 8,
+      "ratio": "21:9",
+      "tier": "4K"
+     }
+    ],
+    "default_size": "3072*3072",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "3072*3072",
+      "label": "3072×3072 (1:1, 3K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "3K"
+     },
+     {
+      "id": "3456*2592",
+      "label": "3456×2592 (4:3, 3K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "3K"
+     },
+     {
+      "id": "2592*3456",
+      "label": "2592×3456 (3:4, 3K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "3K"
+     },
+     {
+      "id": "3744*2496",
+      "label": "3744×2496 (3:2, 4K)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "4K"
+     },
+     {
+      "id": "2496*3744",
+      "label": "2496×3744 (2:3, 4K)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "4K"
+     },
+     {
+      "id": "4096*2304",
+      "label": "4096×2304 (16:9, 4K)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "4K"
+     },
+     {
+      "id": "2304*4096",
+      "label": "2304×4096 (9:16, 4K)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "4K"
+     },
+     {
+      "id": "4704*2016",
+      "label": "4704×2016 (21:9, 4K)",
+      "credits": 8,
+      "ratio": "21:9",
+      "tier": "4K"
+     }
+    ],
+    "default_size": "3072*3072",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-seedream-5-5",
+   "slug": "vellria-seedream-5-5",
+   "label": "Seedream 5.5",
+   "kind": "image",
+   "family": "seedream-5-5",
+   "developer": "ByteDance",
+   "text": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2368*1776",
+      "label": "2368×1776 (4:3, 2K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*2368",
+      "label": "1776×2368 (3:4, 2K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2496*1664",
+      "label": "2496×1664 (3:2, 2K)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "2K"
+     },
+     {
+      "id": "1664*2496",
+      "label": "1664×2496 (2:3, 2K)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "2K"
+     },
+     {
+      "id": "2816*1584",
+      "label": "2816×1584 (16:9, 2K)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1584*2816",
+      "label": "1584×2816 (9:16, 2K)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "3136*1344",
+      "label": "3136×1344 (21:9, 2K)",
+      "credits": 8,
+      "ratio": "21:9",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2368*1776",
+      "label": "2368×1776 (4:3, 2K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*2368",
+      "label": "1776×2368 (3:4, 2K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2496*1664",
+      "label": "2496×1664 (3:2, 2K)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "2K"
+     },
+     {
+      "id": "1664*2496",
+      "label": "1664×2496 (2:3, 2K)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "2K"
+     },
+     {
+      "id": "2816*1584",
+      "label": "2816×1584 (16:9, 2K)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1584*2816",
+      "label": "1584×2816 (9:16, 2K)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "3136*1344",
+      "label": "3136×1344 (21:9, 2K)",
+      "credits": 8,
+      "ratio": "21:9",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": 36000000
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-seedream-4-5",
+   "slug": "vellria-seedream-4-5",
+   "label": "Seedream 4.5",
+   "kind": "image",
+   "family": "seedream-4-5",
+   "developer": "ByteDance",
+   "text": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 9,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2304*1728",
+      "label": "2304×1728 (4:3, 2K)",
+      "credits": 9,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1728*2304",
+      "label": "1728×2304 (3:4, 2K)",
+      "credits": 9,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2496*1664",
+      "label": "2496×1664 (3:2, 2K)",
+      "credits": 9,
+      "ratio": "3:2",
+      "tier": "2K"
+     },
+     {
+      "id": "1664*2496",
+      "label": "1664×2496 (2:3, 2K)",
+      "credits": 9,
+      "ratio": "2:3",
+      "tier": "2K"
+     },
+     {
+      "id": "2848*1600",
+      "label": "2848×1600 (16:9, 2K)",
+      "credits": 9,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1600*2848",
+      "label": "1600×2848 (9:16, 2K)",
+      "credits": 9,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "3136*1344",
+      "label": "3136×1344 (21:9, 2K)",
+      "credits": 9,
+      "ratio": "21:9",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 9,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2304*1728",
+      "label": "2304×1728 (4:3, 2K)",
+      "credits": 9,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1728*2304",
+      "label": "1728×2304 (3:4, 2K)",
+      "credits": 9,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2496*1664",
+      "label": "2496×1664 (3:2, 2K)",
+      "credits": 9,
+      "ratio": "3:2",
+      "tier": "2K"
+     },
+     {
+      "id": "1664*2496",
+      "label": "1664×2496 (2:3, 2K)",
+      "credits": 9,
+      "ratio": "2:3",
+      "tier": "2K"
+     },
+     {
+      "id": "2848*1600",
+      "label": "2848×1600 (16:9, 2K)",
+      "credits": 9,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1600*2848",
+      "label": "1600×2848 (9:16, 2K)",
+      "credits": 9,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "3136*1344",
+      "label": "3136×1344 (21:9, 2K)",
+      "credits": 9,
+      "ratio": "21:9",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-seedream-4",
+   "slug": "vellria-seedream-4",
+   "label": "Seedream 4",
+   "kind": "image",
+   "family": "seedream-4",
+   "developer": "ByteDance",
+   "text": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 7,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2368*1776",
+      "label": "2368×1776 (4:3, 2K)",
+      "credits": 7,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*2368",
+      "label": "1776×2368 (3:4, 2K)",
+      "credits": 7,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2816*1584",
+      "label": "2816×1584 (16:9, 2K)",
+      "credits": 7,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1584*2816",
+      "label": "1584×2816 (9:16, 2K)",
+      "credits": 7,
+      "ratio": "9:16",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "2K",
+      "label": "2K, input aspect ratio (adaptive, 2K)",
+      "credits": 7,
+      "ratio": "adaptive",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 7,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2368*1776",
+      "label": "2368×1776 (4:3, 2K)",
+      "credits": 7,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*2368",
+      "label": "1776×2368 (3:4, 2K)",
+      "credits": 7,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2816*1584",
+      "label": "2816×1584 (16:9, 2K)",
+      "credits": 7,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1584*2816",
+      "label": "1584×2816 (9:16, 2K)",
+      "credits": 7,
+      "ratio": "9:16",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2K",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-wan-2-7",
+   "slug": "vellria-wan-2-7",
+   "label": "Wan 2.7",
+   "kind": "image",
+   "family": "wan-2-7",
+   "developer": "Alibaba",
+   "text": {
+    "sizes": [
+     {
+      "id": "2K",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2K",
+    "max_prompt_length": 5000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "2K",
+      "label": "2K, input aspect ratio (adaptive, 2K)",
+      "credits": 8,
+      "ratio": "adaptive",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2K",
+    "max_prompt_length": 5000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 9,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-bria-fibo-2-0",
+   "slug": "vellria-bria-fibo-2-0",
+   "label": "Bria FIBO 2.0",
+   "kind": "image",
+   "family": "bria-fibo-2-0",
+   "developer": "Bria",
+   "text": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 10,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2304*1536",
+      "label": "2304×1536 (3:2, 2K)",
+      "credits": 10,
+      "ratio": "3:2",
+      "tier": "2K"
+     },
+     {
+      "id": "1536*2304",
+      "label": "1536×2304 (2:3, 2K)",
+      "credits": 10,
+      "ratio": "2:3",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*1536",
+      "label": "2048×1536 (4:3, 2K)",
+      "credits": 10,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1536*2048",
+      "label": "1536×2048 (3:4, 2K)",
+      "credits": 10,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "1920*1536",
+      "label": "1920×1536 (5:4, 2K)",
+      "credits": 10,
+      "ratio": "5:4",
+      "tier": "2K"
+     },
+     {
+      "id": "1536*1920",
+      "label": "1536×1920 (4:5, 2K)",
+      "credits": 10,
+      "ratio": "4:5",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*1152",
+      "label": "2048×1152 (16:9, 2K)",
+      "credits": 10,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1152*2048",
+      "label": "1152×2048 (9:16, 2K)",
+      "credits": 10,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1, 1K)",
+      "credits": 10,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2, 1K)",
+      "credits": 10,
+      "ratio": "3:2",
+      "tier": "1K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3, 1K)",
+      "credits": 10,
+      "ratio": "2:3",
+      "tier": "1K"
+     },
+     {
+      "id": "1152*864",
+      "label": "1152×864 (4:3, 1K)",
+      "credits": 10,
+      "ratio": "4:3",
+      "tier": "1K"
+     },
+     {
+      "id": "864*1152",
+      "label": "864×1152 (3:4, 1K)",
+      "credits": 10,
+      "ratio": "3:4",
+      "tier": "1K"
+     },
+     {
+      "id": "1120*896",
+      "label": "1120×896 (5:4, 1K)",
+      "credits": 10,
+      "ratio": "5:4",
+      "tier": "1K"
+     },
+     {
+      "id": "896*1120",
+      "label": "896×1120 (4:5, 1K)",
+      "credits": 10,
+      "ratio": "4:5",
+      "tier": "1K"
+     },
+     {
+      "id": "1408*792",
+      "label": "1408×792 (16:9, 1K)",
+      "credits": 10,
+      "ratio": "16:9",
+      "tier": "1K"
+     },
+     {
+      "id": "792*1408",
+      "label": "792×1408 (9:16, 1K)",
+      "credits": 10,
+      "ratio": "9:16",
+      "tier": "1K"
+     },
+     {
+      "id": "1280*800",
+      "label": "1280×800 (16:10, 1K)",
+      "credits": 10,
+      "ratio": "16:10",
+      "tier": "1K"
+     },
+     {
+      "id": "800*1280",
+      "label": "800×1280 (10:16, 1K)",
+      "credits": 10,
+      "ratio": "10:16",
+      "tier": "1K"
+     },
+     {
+      "id": "1440*720",
+      "label": "1440×720 (2:1, 1K)",
+      "credits": 10,
+      "ratio": "2:1",
+      "tier": "1K"
+     },
+     {
+      "id": "720*1440",
+      "label": "720×1440 (1:2, 1K)",
+      "credits": 10,
+      "ratio": "1:2",
+      "tier": "1K"
+     },
+     {
+      "id": "1568*672",
+      "label": "1568×672 (21:9, 1K)",
+      "credits": 10,
+      "ratio": "21:9",
+      "tier": "1K"
+     },
+     {
+      "id": "672*1568",
+      "label": "672×1568 (9:21, 1K)",
+      "credits": 10,
+      "ratio": "9:21",
+      "tier": "1K"
+     },
+     {
+      "id": "1776*592",
+      "label": "1776×592 (3:1, 1K)",
+      "credits": 10,
+      "ratio": "3:1",
+      "tier": "1K"
+     },
+     {
+      "id": "592*1776",
+      "label": "592×1776 (1:3, 1K)",
+      "credits": 10,
+      "ratio": "1:3",
+      "tier": "1K"
+     },
+     {
+      "id": "2048*512",
+      "label": "2048×512 (4:1, 1K)",
+      "credits": 10,
+      "ratio": "4:1",
+      "tier": "1K"
+     },
+     {
+      "id": "512*2048",
+      "label": "512×2048 (1:4, 1K)",
+      "credits": 10,
+      "ratio": "1:4",
+      "tier": "1K"
+     },
+     {
+      "id": "2320*464",
+      "label": "2320×464 (5:1, 1K)",
+      "credits": 10,
+      "ratio": "5:1",
+      "tier": "1K"
+     },
+     {
+      "id": "464*2320",
+      "label": "464×2320 (1:5, 1K)",
+      "credits": 10,
+      "ratio": "1:5",
+      "tier": "1K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 10,
+      "ratio": "adaptive",
+      "tier": "1K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 4,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-bria-fibo-1-5",
+   "slug": "vellria-bria-fibo-1-5",
+   "label": "Bria FIBO 1.5",
+   "kind": "image",
+   "family": "bria-fibo-1-5",
+   "developer": "Bria",
+   "text": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1)",
+      "credits": 10,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2304*1536",
+      "label": "2304×1536 (3:2)",
+      "credits": 10,
+      "ratio": "3:2",
+      "tier": "2.3K"
+     },
+     {
+      "id": "1536*2304",
+      "label": "1536×2304 (2:3)",
+      "credits": 10,
+      "ratio": "2:3",
+      "tier": "2.3K"
+     },
+     {
+      "id": "2048*1536",
+      "label": "2048×1536 (4:3)",
+      "credits": 10,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1536*2048",
+      "label": "1536×2048 (3:4)",
+      "credits": 10,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*1152",
+      "label": "2048×1152 (16:9)",
+      "credits": 10,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1152*2048",
+      "label": "1152×2048 (9:16)",
+      "credits": 10,
+      "ratio": "9:16",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 10,
+      "ratio": "adaptive",
+      "tier": "1K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 4,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-minimax-h3-image",
+   "slug": "vellria-minimax-h3-image",
+   "label": "MiniMax H3 Image",
+   "kind": "image",
+   "family": "minimax-h3-image",
+   "developer": "MiniMax",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1184*896",
+      "label": "1184×896 (4:3)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "896*1184",
+      "label": "896×1184 (3:4)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1376*768",
+      "label": "1376×768 (16:9)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1376",
+      "label": "768×1376 (9:16)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 8,
+      "ratio": "adaptive",
+      "tier": "1K"
+     },
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1184*896",
+      "label": "1184×896 (4:3)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "896*1184",
+      "label": "896×1184 (3:4)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1376*768",
+      "label": "1376×768 (16:9)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1376",
+      "label": "768×1376 (9:16)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 9,
+     "extra_credits": 1,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-seedream-5-flash",
+   "slug": "vellria-seedream-5-flash",
+   "label": "Seedream 5 Flash",
+   "kind": "image",
+   "family": "seedream-5-flash",
+   "developer": "ByteDance",
+   "text": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2368*1776",
+      "label": "2368×1776 (4:3, 2K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*2368",
+      "label": "1776×2368 (3:4, 2K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2816*1584",
+      "label": "2816×1584 (16:9, 2K)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1584*2816",
+      "label": "1584×2816 (9:16, 2K)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "2K",
+      "label": "2K, input aspect ratio (adaptive, 2K)",
+      "credits": 8,
+      "ratio": "adaptive",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2368*1776",
+      "label": "2368×1776 (4:3, 2K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*2368",
+      "label": "1776×2368 (3:4, 2K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2816*1584",
+      "label": "2816×1584 (16:9, 2K)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1584*2816",
+      "label": "1584×2816 (9:16, 2K)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2K",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-z-image-turbo",
+   "slug": "vellria-z-image-turbo",
+   "label": "Z-Image Turbo",
+   "kind": "image",
+   "family": "z-image-turbo-image",
+   "developer": "Alibaba Tongyi",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 2,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1536*1024",
+      "label": "1536×1024 (3:2)",
+      "credits": 2,
+      "ratio": "3:2",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1024*1536",
+      "label": "1024×1536 (2:3)",
+      "credits": 2,
+      "ratio": "2:3",
+      "tier": "1.5K"
+     },
+     {
+      "id": "2048*1152",
+      "label": "2048×1152 (16:9)",
+      "credits": 2,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1152*2048",
+      "label": "1152×2048 (9:16)",
+      "credits": 2,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 2,
+      "ratio": "1:1",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 2,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1536*1024",
+      "label": "1536×1024 (3:2)",
+      "credits": 2,
+      "ratio": "3:2",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1024*1536",
+      "label": "1024×1536 (2:3)",
+      "credits": 2,
+      "ratio": "2:3",
+      "tier": "1.5K"
+     },
+     {
+      "id": "2048*1152",
+      "label": "2048×1152 (16:9)",
+      "credits": 2,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1152*2048",
+      "label": "1152×2048 (9:16)",
+      "credits": 2,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 2,
+      "ratio": "1:1",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   }
+  },
+  {
+   "id": "vellria-anima",
+   "slug": "vellria-anima",
+   "label": "Anima",
+   "kind": "image",
+   "family": "anima-image",
+   "developer": "CircleStone Labs",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1168*880",
+      "label": "1168×880 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "880*1168",
+      "label": "880×1168 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1360*768",
+      "label": "1360×768 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1360",
+      "label": "768×1360 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 5,
+      "ratio": "adaptive",
+      "tier": "1K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-anime-pro-spicy",
+   "slug": "vellria-anime-pro-spicy",
+   "label": "Vellria Anime Pro Spicy",
+   "kind": "image",
+   "family": "vellria-anime-pro-spicy",
+   "developer": null,
+   "text": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2368*1776",
+      "label": "2368×1776 (4:3, 2K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*2368",
+      "label": "1776×2368 (3:4, 2K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2496*1664",
+      "label": "2496×1664 (3:2, 2K)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "2K"
+     },
+     {
+      "id": "1664*2496",
+      "label": "1664×2496 (2:3, 2K)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "2K"
+     },
+     {
+      "id": "2816*1584",
+      "label": "2816×1584 (16:9, 2K)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1584*2816",
+      "label": "1584×2816 (9:16, 2K)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "3136*1344",
+      "label": "3136×1344 (21:9, 2K)",
+      "credits": 8,
+      "ratio": "21:9",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 9348,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1, 2K)",
+      "credits": 8,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "2368*1776",
+      "label": "2368×1776 (4:3, 2K)",
+      "credits": 8,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1776*2368",
+      "label": "1776×2368 (3:4, 2K)",
+      "credits": 8,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2496*1664",
+      "label": "2496×1664 (3:2, 2K)",
+      "credits": 8,
+      "ratio": "3:2",
+      "tier": "2K"
+     },
+     {
+      "id": "1664*2496",
+      "label": "1664×2496 (2:3, 2K)",
+      "credits": 8,
+      "ratio": "2:3",
+      "tier": "2K"
+     },
+     {
+      "id": "2816*1584",
+      "label": "2816×1584 (16:9, 2K)",
+      "credits": 8,
+      "ratio": "16:9",
+      "tier": "2K"
+     },
+     {
+      "id": "1584*2816",
+      "label": "1584×2816 (9:16, 2K)",
+      "credits": 8,
+      "ratio": "9:16",
+      "tier": "2K"
+     },
+     {
+      "id": "3136*1344",
+      "label": "3136×1344 (21:9, 2K)",
+      "credits": 8,
+      "ratio": "21:9",
+      "tier": "2K"
+     }
+    ],
+    "default_size": "2048*2048",
+    "max_prompt_length": 9348,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": 36000000
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-p-image",
+   "slug": "vellria-p-image",
+   "label": "Pruna P-Image",
+   "kind": "image",
+   "family": "pruna-p-image",
+   "developer": "Pruna AI",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 4,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1216*832",
+      "label": "1216×832 (3:2)",
+      "credits": 4,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1216",
+      "label": "832×1216 (2:3)",
+      "credits": 4,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1152*896",
+      "label": "1152×896 (4:3)",
+      "credits": 4,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "896*1152",
+      "label": "896×1152 (3:4)",
+      "credits": 4,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1344*768",
+      "label": "1344×768 (16:9)",
+      "credits": 4,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1344",
+      "label": "768×1344 (9:16)",
+      "credits": 4,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 4,
+      "ratio": "adaptive",
+      "tier": "1K"
+     },
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 4,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1216*832",
+      "label": "1216×832 (3:2)",
+      "credits": 4,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1216",
+      "label": "832×1216 (2:3)",
+      "credits": 4,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1152*896",
+      "label": "1152×896 (4:3)",
+      "credits": 4,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "896*1152",
+      "label": "896×1152 (3:4)",
+      "credits": 4,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1344*768",
+      "label": "1344×768 (16:9)",
+      "credits": 4,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1344",
+      "label": "768×1344 (9:16)",
+      "credits": 4,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 5,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-flux-2-klein-9b",
+   "slug": "vellria-flux-2-klein-9b",
+   "label": "Flux 2 Klein 9B",
+   "kind": "image",
+   "family": "flux-2-klein",
+   "developer": "Black Forest Labs",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1152*864",
+      "label": "1152×864 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "864*1152",
+      "label": "864×1152 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1360*768",
+      "label": "1360×768 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1360",
+      "label": "768×1360 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 5,
+      "ratio": "adaptive",
+      "tier": "1K"
+     },
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1152*864",
+      "label": "1152×864 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "864*1152",
+      "label": "864×1152 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1360*768",
+      "label": "1360×768 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1360",
+      "label": "768×1360 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 3,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  },
+  {
+   "id": "vellria-moss-image",
+   "slug": "vellria-moss-image",
+   "label": "Moss Image",
+   "kind": "image",
+   "family": "moss",
+   "developer": "OpenMOSS",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1168*880",
+      "label": "1168×880 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "880*1168",
+      "label": "880×1168 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1136*912",
+      "label": "1136×912 (5:4)",
+      "credits": 5,
+      "ratio": "5:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "912*1136",
+      "label": "912×1136 (4:5)",
+      "credits": 5,
+      "ratio": "4:5",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1360*768",
+      "label": "1360×768 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1360",
+      "label": "768×1360 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     },
+     {
+      "id": "1440*720",
+      "label": "1440×720 (2:1)",
+      "credits": 5,
+      "ratio": "2:1",
+      "tier": "1.4K"
+     },
+     {
+      "id": "720*1440",
+      "label": "720×1440 (1:2)",
+      "credits": 5,
+      "ratio": "1:2",
+      "tier": "1.4K"
+     },
+     {
+      "id": "1552*656",
+      "label": "1552×656 (21:9)",
+      "credits": 5,
+      "ratio": "21:9",
+      "tier": "1.5K"
+     },
+     {
+      "id": "656*1552",
+      "label": "656×1552 (9:21)",
+      "credits": 5,
+      "ratio": "9:21",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1760*576",
+      "label": "1760×576 (3:1)",
+      "credits": 5,
+      "ratio": "3:1",
+      "tier": "1.7K"
+     },
+     {
+      "id": "576*1760",
+      "label": "576×1760 (1:3)",
+      "credits": 5,
+      "ratio": "1:3",
+      "tier": "1.7K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1168*880",
+      "label": "1168×880 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "880*1168",
+      "label": "880×1168 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1136*912",
+      "label": "1136×912 (5:4)",
+      "credits": 5,
+      "ratio": "5:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "912*1136",
+      "label": "912×1136 (4:5)",
+      "credits": 5,
+      "ratio": "4:5",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1360*768",
+      "label": "1360×768 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1360",
+      "label": "768×1360 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     },
+     {
+      "id": "1440*720",
+      "label": "1440×720 (2:1)",
+      "credits": 5,
+      "ratio": "2:1",
+      "tier": "1.4K"
+     },
+     {
+      "id": "720*1440",
+      "label": "720×1440 (1:2)",
+      "credits": 5,
+      "ratio": "1:2",
+      "tier": "1.4K"
+     },
+     {
+      "id": "1552*656",
+      "label": "1552×656 (21:9)",
+      "credits": 5,
+      "ratio": "21:9",
+      "tier": "1.5K"
+     },
+     {
+      "id": "656*1552",
+      "label": "656×1552 (9:21)",
+      "credits": 5,
+      "ratio": "9:21",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1760*576",
+      "label": "1760×576 (3:1)",
+      "credits": 5,
+      "ratio": "3:1",
+      "tier": "1.7K"
+     },
+     {
+      "id": "576*1760",
+      "label": "576×1760 (1:3)",
+      "credits": 5,
+      "ratio": "1:3",
+      "tier": "1.7K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   }
+  },
+  {
+   "id": "vellria-jib-mix-qwen-image",
+   "slug": "vellria-jib-mix-qwen-image",
+   "label": "Jib Mix Qwen Image",
+   "kind": "image",
+   "family": "jib-mix-qwen",
+   "developer": "J1B",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1152*864",
+      "label": "1152×864 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "864*1152",
+      "label": "864×1152 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1360*768",
+      "label": "1360×768 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1360",
+      "label": "768×1360 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1248*832",
+      "label": "1248×832 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "1.2K"
+     },
+     {
+      "id": "832*1248",
+      "label": "832×1248 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "1.2K"
+     },
+     {
+      "id": "1152*864",
+      "label": "1152×864 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "1.1K"
+     },
+     {
+      "id": "864*1152",
+      "label": "864×1152 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "1.1K"
+     },
+     {
+      "id": "1360*768",
+      "label": "1360×768 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "1.3K"
+     },
+     {
+      "id": "768*1360",
+      "label": "768×1360 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "1.3K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   }
+  },
+  {
+   "id": "vellria-z-image-spicy",
+   "slug": "vellria-z-image-spicy",
+   "label": "Z-Image Spicy",
+   "kind": "image",
+   "family": "z-image-spicy-image",
+   "developer": "Alibaba Tongyi",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 4,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1024*1536",
+      "label": "1024×1536 (2:3)",
+      "credits": 4,
+      "ratio": "2:3",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1536*1024",
+      "label": "1536×1024 (3:2)",
+      "credits": 4,
+      "ratio": "3:2",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1152*1536",
+      "label": "1152×1536 (3:4)",
+      "credits": 4,
+      "ratio": "3:4",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1536*1152",
+      "label": "1536×1152 (4:3)",
+      "credits": 4,
+      "ratio": "4:3",
+      "tier": "1.5K"
+     },
+     {
+      "id": "864*1536",
+      "label": "864×1536 (9:16)",
+      "credits": 4,
+      "ratio": "9:16",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1536*864",
+      "label": "1536×864 (16:9)",
+      "credits": 4,
+      "ratio": "16:9",
+      "tier": "1.5K"
+     }
+    ],
+    "default_size": "1024*1536",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 4,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "1024*1536",
+      "label": "1024×1536 (2:3)",
+      "credits": 4,
+      "ratio": "2:3",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1536*1024",
+      "label": "1536×1024 (3:2)",
+      "credits": 4,
+      "ratio": "3:2",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1152*1536",
+      "label": "1152×1536 (3:4)",
+      "credits": 4,
+      "ratio": "3:4",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1536*1152",
+      "label": "1536×1152 (4:3)",
+      "credits": 4,
+      "ratio": "4:3",
+      "tier": "1.5K"
+     },
+     {
+      "id": "864*1536",
+      "label": "864×1536 (9:16)",
+      "credits": 4,
+      "ratio": "9:16",
+      "tier": "1.5K"
+     },
+     {
+      "id": "1536*864",
+      "label": "1536×864 (16:9)",
+      "credits": 4,
+      "ratio": "16:9",
+      "tier": "1.5K"
+     }
+    ],
+    "default_size": "1024*1536",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   }
+  },
+  {
+   "id": "vellria-z-image-spicy-pro",
+   "slug": "vellria-z-image-spicy-pro",
+   "label": "Z-Image Spicy Pro",
+   "kind": "image",
+   "family": "z-image-spicy-pro-image",
+   "developer": "Alibaba Tongyi",
+   "text": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "1536*2048",
+      "label": "1536×2048 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*1536",
+      "label": "2048×1536 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1680*2520",
+      "label": "1680×2520 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "2.5K"
+     },
+     {
+      "id": "2520*1680",
+      "label": "2520×1680 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "2.5K"
+     },
+     {
+      "id": "1440*2560",
+      "label": "1440×2560 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "2.5K"
+     },
+     {
+      "id": "2560*1440",
+      "label": "2560×1440 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "2.5K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1024*1024",
+      "label": "1024×1024 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "1K"
+     },
+     {
+      "id": "2048*2048",
+      "label": "2048×2048 (1:1)",
+      "credits": 5,
+      "ratio": "1:1",
+      "tier": "2K"
+     },
+     {
+      "id": "1536*2048",
+      "label": "1536×2048 (3:4)",
+      "credits": 5,
+      "ratio": "3:4",
+      "tier": "2K"
+     },
+     {
+      "id": "2048*1536",
+      "label": "2048×1536 (4:3)",
+      "credits": 5,
+      "ratio": "4:3",
+      "tier": "2K"
+     },
+     {
+      "id": "1680*2520",
+      "label": "1680×2520 (2:3)",
+      "credits": 5,
+      "ratio": "2:3",
+      "tier": "2.5K"
+     },
+     {
+      "id": "2520*1680",
+      "label": "2520×1680 (3:2)",
+      "credits": 5,
+      "ratio": "3:2",
+      "tier": "2.5K"
+     },
+     {
+      "id": "1440*2560",
+      "label": "1440×2560 (9:16)",
+      "credits": 5,
+      "ratio": "9:16",
+      "tier": "2.5K"
+     },
+     {
+      "id": "2560*1440",
+      "label": "2560×1440 (16:9)",
+      "credits": 5,
+      "ratio": "16:9",
+      "tier": "2.5K"
+     }
+    ],
+    "default_size": "1024*1024",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": null
+   }
+  },
+  {
+   "id": "vellria-qwen-image-edit-spicy",
+   "slug": "vellria-qwen-image-edit-spicy",
+   "label": "Qwen Image Edit Spicy",
+   "kind": "image",
+   "family": "qwen-edit-spicy",
+   "developer": "Alibaba",
+   "text": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 10,
+      "ratio": "adaptive",
+      "tier": "1K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 3,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "reference": {
+    "sizes": [
+     {
+      "id": "1K",
+      "label": "1K, input aspect ratio (adaptive, 1K)",
+      "credits": 10,
+      "ratio": "adaptive",
+      "tier": "1K"
+     }
+    ],
+    "default_size": "1K",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "seed",
+      "type": "integer",
+      "min": 0,
+      "max": 2147483647,
+      "random_when_omitted": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 3,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   }
+  }
+ ],
+ "video": [
+  {
+   "id": "vellria-seedance-2-5",
+   "slug": "vellria-seedance-2-5",
+   "label": "Seedance 2.5",
+   "kind": "video",
+   "family": "seedance-2-5",
+   "developer": "ByteDance",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 75
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 150
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 4,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "21:9",
+      "label": "21:9 (cinemascope)"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "adaptive",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 75
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 150
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 4,
+    "max_duration": 30,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 300,
+      "max_side": 6000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 75
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 150
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 4,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "21:9",
+      "label": "21:9 (cinemascope)"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "adaptive",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 300,
+      "max_side": 6000,
+      "max_pixels": null
+     }
+    },
+    "reference_token": "@image{n}"
+   }
+  },
+  {
+   "id": "vellria-seedance-2-5-flash",
+   "slug": "vellria-seedance-2-5-flash",
+   "label": "Seedance 2.5 Flash",
+   "kind": "video",
+   "family": "seedance-2-5-flash",
+   "developer": "ByteDance",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 75
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 4,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "21:9",
+      "label": "21:9 (cinemascope)"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "adaptive",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 75
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 4,
+    "max_duration": 30,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 300,
+      "max_side": 6000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 75
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 4,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "21:9",
+      "label": "21:9 (cinemascope)"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "adaptive",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 300,
+      "max_side": 6000,
+      "max_pixels": null
+     }
+    },
+    "reference_token": "@image{n}"
+   }
+  },
+  {
+   "id": "vellria-seedance-2-0",
+   "slug": "vellria-seedance-2-0",
+   "label": "Seedance 2.0",
+   "kind": "video",
+   "family": "seedance-2-0",
+   "developer": "ByteDance",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 30
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 60
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 140
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 4,
+    "max_duration": 15,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "21:9",
+      "label": "21:9 (cinemascope)"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "adaptive",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 30
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 60
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 140
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 4,
+    "max_duration": 15,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 300,
+      "max_side": 6000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-minimax-h3-video",
+   "slug": "vellria-minimax-h3-video",
+   "label": "MiniMax H3 Video",
+   "kind": "video",
+   "family": "minimax-h3",
+   "developer": "MiniMax",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480P",
+      "label": "480p",
+      "credits_per_second": 6
+     },
+     {
+      "id": "768P",
+      "label": "768p",
+      "credits_per_second": 9
+     },
+     {
+      "id": "1440p-sr",
+      "label": "1440p",
+      "credits_per_second": 15
+     },
+     {
+      "id": "4k-sr",
+      "label": "4K",
+      "credits_per_second": 20
+     }
+    ],
+    "default_resolution": "768P",
+    "min_duration": 4,
+    "max_duration": 15,
+    "ratios": [
+     {
+      "id": "21:9",
+      "label": "21:9 (cinemascope)"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480P",
+      "label": "480p",
+      "credits_per_second": 6
+     },
+     {
+      "id": "768P",
+      "label": "768p",
+      "credits_per_second": 9
+     },
+     {
+      "id": "1440p-sr",
+      "label": "1440p",
+      "credits_per_second": 15
+     },
+     {
+      "id": "4k-sr",
+      "label": "4K",
+      "credits_per_second": 20
+     }
+    ],
+    "default_resolution": "768P",
+    "min_duration": 4,
+    "max_duration": 15,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 7000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": 256,
+      "max_side": 5760,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-minimax-h3-max",
+   "slug": "vellria-minimax-h3-max",
+   "label": "MiniMax H3 Max",
+   "kind": "video",
+   "family": "minimax-h3-max",
+   "developer": "MiniMax",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480P",
+      "label": "480p",
+      "credits_per_second": 15
+     },
+     {
+      "id": "768P",
+      "label": "768p",
+      "credits_per_second": 25
+     },
+     {
+      "id": "1440p-sr",
+      "label": "1440p",
+      "credits_per_second": 40
+     },
+     {
+      "id": "4k-sr",
+      "label": "4K",
+      "credits_per_second": 60
+     }
+    ],
+    "default_resolution": "768P",
+    "min_duration": 5,
+    "max_duration": 15,
+    "ratios": [
+     {
+      "id": "21:9",
+      "label": "21:9 (cinemascope)"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480P",
+      "label": "480p",
+      "credits_per_second": 15
+     },
+     {
+      "id": "768P",
+      "label": "768p",
+      "credits_per_second": 25
+     },
+     {
+      "id": "1440p-sr",
+      "label": "1440p",
+      "credits_per_second": 40
+     },
+     {
+      "id": "4k-sr",
+      "label": "4K",
+      "credits_per_second": 60
+     }
+    ],
+    "default_resolution": "768P",
+    "min_duration": 5,
+    "max_duration": 15,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 7000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": 256,
+      "max_side": 5760,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-3",
+   "slug": "vellria-wan-3",
+   "label": "Wan 3.0",
+   "kind": "video",
+   "family": "wan-3",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 15
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 30
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 60
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 15
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 30
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 60
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 15
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 30
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 60
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    },
+    "reference_token": "@image{n}"
+   }
+  },
+  {
+   "id": "vellria-wan-3-pro",
+   "slug": "vellria-wan-3-pro",
+   "label": "Wan 3.0 Pro",
+   "kind": "video",
+   "family": "wan-3-pro",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 20
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 40
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 80
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 20
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 40
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 80
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 20
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 40
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 80
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 10,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    },
+    "reference_token": "@image{n}"
+   }
+  },
+  {
+   "id": "vellria-wan-2-2",
+   "slug": "vellria-wan-2-2",
+   "label": "Wan 2.2",
+   "kind": "video",
+   "family": "wan-2-2",
+   "developer": "Alibaba Tongyi Wan",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 8
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 15
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 5,
+    "max_duration": 8,
+    "durations": [
+     5,
+     8
+    ],
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 8
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 15
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 5,
+    "max_duration": 8,
+    "durations": [
+     5,
+     8
+    ],
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-p-video-2-pro",
+   "slug": "vellria-p-video-2-pro",
+   "label": "Pruna P-Video 2 Pro",
+   "kind": "video",
+   "family": "pruna-p-video-2-pro",
+   "developer": "Pruna AI",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 12
+     },
+     {
+      "id": "768p",
+      "label": "768p",
+      "credits_per_second": 20
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 5,
+    "max_duration": 15,
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "3:2",
+      "label": "3:2"
+     },
+     {
+      "id": "2:3",
+      "label": "2:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 12
+     },
+     {
+      "id": "768p",
+      "label": "768p",
+      "credits_per_second": 20
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 5,
+    "max_duration": 15,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-p-video-2",
+   "slug": "vellria-p-video-2",
+   "label": "Pruna P-Video 2",
+   "kind": "video",
+   "family": "pruna-p-video-2",
+   "developer": "Pruna AI",
+   "text": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 8
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 15
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 1,
+    "max_duration": 20,
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "3:2",
+      "label": "3:2"
+     },
+     {
+      "id": "2:3",
+      "label": "2:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 8
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 15
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 1,
+    "max_duration": 20,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-ltx-2-5-pro",
+   "slug": "vellria-ltx-2-5-pro",
+   "label": "LTX 2.5 Pro",
+   "kind": "video",
+   "family": "ltx-2-5-pro",
+   "developer": "Lightricks",
+   "text": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 45
+     },
+     {
+      "id": "1440p",
+      "label": "1440p",
+      "credits_per_second": 70
+     },
+     {
+      "id": "4k",
+      "label": "4K",
+      "credits_per_second": 105
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 6,
+    "max_duration": 10,
+    "durations": [
+     6,
+     8,
+     10
+    ],
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 45
+     },
+     {
+      "id": "1440p",
+      "label": "1440p",
+      "credits_per_second": 70
+     },
+     {
+      "id": "4k",
+      "label": "4K",
+      "credits_per_second": 105
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 6,
+    "max_duration": 10,
+    "durations": [
+     6,
+     8,
+     10
+    ],
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-ltx-2-5-fast",
+   "slug": "vellria-ltx-2-5-fast",
+   "label": "LTX 2.5 Fast",
+   "kind": "video",
+   "family": "ltx-2-5-fast",
+   "developer": "Lightricks",
+   "text": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 25
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 35
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 6,
+    "max_duration": 20,
+    "durations": [
+     6,
+     8,
+     10,
+     12,
+     14,
+     16,
+     18,
+     20
+    ],
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 25
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 35
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 6,
+    "max_duration": 20,
+    "durations": [
+     6,
+     8,
+     10,
+     12,
+     14,
+     16,
+     18,
+     20
+    ],
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-3-spicy",
+   "slug": "vellria-wan-3-spicy",
+   "label": "Wan 3.0 Spicy",
+   "kind": "video",
+   "family": "wan-3-spicy",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 13
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 25
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 50
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 13
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 25
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 50
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-3-pro-spicy",
+   "slug": "vellria-wan-3-pro-spicy",
+   "label": "Wan 3.0 Pro Spicy",
+   "kind": "video",
+   "family": "wan-3-pro-spicy",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 45
+     }
+    ],
+    "default_resolution": "1080p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 45
+     }
+    ],
+    "default_resolution": "1080p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-3-prime-spicy",
+   "slug": "vellria-wan-3-prime-spicy",
+   "label": "Wan 3.0 Prime Spicy",
+   "kind": "video",
+   "family": "wan-3-prime-spicy",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 17
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 70
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 17
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 35
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 70
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-3-vsr-prime-spicy",
+   "slug": "vellria-wan-3-vsr-prime-spicy",
+   "label": "Wan 3.0 VSR Prime Spicy",
+   "kind": "video",
+   "family": "wan-3-vsr-prime-spicy",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "2k",
+      "label": "2K",
+      "credits_per_second": 70
+     },
+     {
+      "id": "4k",
+      "label": "4K",
+      "credits_per_second": 78
+     }
+    ],
+    "default_resolution": "2k",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": [
+     {
+      "id": "adaptive",
+      "label": "Adaptive"
+     },
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "2k",
+      "label": "2K",
+      "credits_per_second": 70
+     },
+     {
+      "id": "4k",
+      "label": "4K",
+      "credits_per_second": 78
+     }
+    ],
+    "default_resolution": "2k",
+    "min_duration": 2,
+    "max_duration": 30,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 7500,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-2-7-spicy",
+   "slug": "vellria-wan-2-7-spicy",
+   "label": "Wan 2.7 Spicy",
+   "kind": "video",
+   "family": "wan-2-7-spicy",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 33
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 50
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 2,
+    "max_duration": 15,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     },
+     {
+      "name": "negative_prompt",
+      "type": "text",
+      "max_length": 10000
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    }
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 33
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 50
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 2,
+    "max_duration": 15,
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     },
+     {
+      "name": "negative_prompt",
+      "type": "text",
+      "max_length": 10000
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": 240,
+      "max_side": 8000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-2-2-spicy",
+   "slug": "vellria-wan-2-2-spicy",
+   "label": "Wan 2.2 Spicy",
+   "kind": "video",
+   "family": "wan-2-2-spicy",
+   "developer": "Alibaba Tongyi Wan",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 5
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 10
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 5,
+    "max_duration": 8,
+    "durations": [
+     5,
+     8
+    ],
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 5
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 10
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 5,
+    "max_duration": 8,
+    "durations": [
+     5,
+     8
+    ],
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-2-6-spicy",
+   "slug": "vellria-wan-2-6-spicy",
+   "label": "Wan 2.6 Spicy",
+   "kind": "video",
+   "family": "wan-2-6-spicy",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 25
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 38
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 5,
+    "max_duration": 15,
+    "durations": [
+     5,
+     10,
+     15
+    ],
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 2000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 25
+     },
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 38
+     }
+    ],
+    "default_resolution": "720p",
+    "min_duration": 5,
+    "max_duration": 15,
+    "durations": [
+     5,
+     10,
+     15
+    ],
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 2000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": 360,
+      "max_side": 2000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-wan-2-6-spark-spicy",
+   "slug": "vellria-wan-2-6-spark-spicy",
+   "label": "Wan 2.6 Spark Spicy",
+   "kind": "video",
+   "family": "wan-2-6-spark-spicy",
+   "developer": "Alibaba",
+   "text": {
+    "resolutions": [
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 25
+     }
+    ],
+    "default_resolution": "1080p",
+    "min_duration": 5,
+    "max_duration": 15,
+    "durations": [
+     5,
+     10,
+     15
+    ],
+    "ratios": [
+     {
+      "id": "16:9",
+      "label": "16:9 (landscape)"
+     },
+     {
+      "id": "4:3",
+      "label": "4:3"
+     },
+     {
+      "id": "1:1",
+      "label": "1:1 (square)"
+     },
+     {
+      "id": "3:4",
+      "label": "3:4"
+     },
+     {
+      "id": "9:16",
+      "label": "9:16 (portrait)"
+     }
+    ],
+    "default_ratio": "16:9",
+    "max_prompt_length": 2000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": null
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "1080p",
+      "label": "1080p",
+      "credits_per_second": 25
+     }
+    ],
+    "default_resolution": "1080p",
+    "min_duration": 5,
+    "max_duration": 15,
+    "durations": [
+     5,
+     10,
+     15
+    ],
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 2000,
+    "parameters": [
+     {
+      "name": "audio",
+      "type": "boolean",
+      "default": true
+     }
+    ],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 10485760,
+      "min_side": 360,
+      "max_side": 2000,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  },
+  {
+   "id": "vellria-lime-1-spicy",
+   "slug": "vellria-lime-1-spicy",
+   "label": "Lime 1.0 Spicy",
+   "kind": "video",
+   "family": "lime-1-spicy",
+   "developer": "Lime",
+   "text": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 8
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 10
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 5,
+    "max_duration": 10,
+    "durations": [
+     5,
+     10
+    ],
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "reference": {
+    "resolutions": [
+     {
+      "id": "480p",
+      "label": "480p",
+      "credits_per_second": 8
+     },
+     {
+      "id": "720p",
+      "label": "720p",
+      "credits_per_second": 10
+     }
+    ],
+    "default_resolution": "480p",
+    "min_duration": 5,
+    "max_duration": 10,
+    "durations": [
+     5,
+     10
+    ],
+    "ratios": null,
+    "default_ratio": null,
+    "max_prompt_length": 10000,
+    "parameters": [],
+    "reference_images": {
+     "min": 1,
+     "max": 1,
+     "extra_credits": 0,
+     "roles": null,
+     "limits": {
+      "max_bytes": 20971520,
+      "min_side": null,
+      "max_side": null,
+      "max_pixels": null
+     }
+    }
+   },
+   "subject": null
+  }
+ ]
+}

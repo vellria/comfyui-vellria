@@ -1,0 +1,10 @@
+# local API key
+config.json
+# model list cache written at startup
+cache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.DS_Store

@@ -1,0 +1,64 @@
+{
+  "last_node_id": 1,
+  "last_link_id": 0,
+  "nodes": [
+    {
+      "id": 1,
+      "type": "VellriaVideo",
+      "pos": [
+        420,
+        100
+      ],
+      "size": [
+        400,
+        460
+      ],
+      "flags": {},
+      "order": 0,
+      "mode": 0,
+      "inputs": [
+        {
+          "name": "start_image",
+          "type": "IMAGE",
+          "link": null
+        },
+        {
+          "name": "auth",
+          "type": "VELLRIA_AUTH",
+          "link": null
+        }
+      ],
+      "outputs": [
+        {
+          "name": "video",
+          "type": "VIDEO",
+          "links": [],
+          "slot_index": 0
+        },
+        {
+          "name": "file_path",
+          "type": "STRING",
+          "links": [],
+          "slot_index": 1
+        }
+      ],
+      "properties": {
+        "Node name for S&R": "VellriaVideo"
+      },
+      "widgets_values": [
+        "Slow dolly shot through a neon-lit street in the rain at night",
+        "vellria-seedance-2-5-flash",
+        5,
+        "auto",
+        "auto",
+        true,
+        ""
+      ]
+    }
+  ],
+  "links": [],
+  "groups": [],
+  "config": {},
+  "extra": {},
+  "version": 0.4
+}
