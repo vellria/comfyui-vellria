@@ -19,5 +19,4 @@ Documentation = "https://vellria.com/en/docs"
 [tool.comfy]
 PublisherId = "vellria"
 DisplayName = "Vellria"
-# TODO: set Icon to a public square image URL (SVG/PNG/JPG/GIF, max 400x400) before publishing.
-Icon = ""
+Icon = "https://raw.githubusercontent.com/vellria/comfyui-vellria/main/assets/icon.png"
